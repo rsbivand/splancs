@@ -4,7 +4,7 @@
 
 
 /* .C calls */
-extern void ptinpoly1(void *, void *, void *, void *, void *, void *, void *, void *);
+extern void ptinpoly1(int *presult, double *xpt, double *ypt, double *xbuf, double *ybuf, int *numpts, double *bb, int *npts);
 
 /* .Fortran calls */
 extern void F77_NAME(areapl)(void *, void *, void *, void *);
