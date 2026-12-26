@@ -29,7 +29,7 @@ khvc <- function(pts1,pts2,poly,s)
         v12 <- vector(mode='numeric',length=ns)
 	v22 <- vector(mode='numeric',length=ns)
 
-slist <- .Fortran("khvc",
+slist <- .Fortran(C_khvc,
                 x,
                 y,
                 as.integer(n),

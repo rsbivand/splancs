@@ -40,7 +40,7 @@ kernel2d <- function(pts,poly,h0,nx=20,ny=20,kernel='quartic',quiet=FALSE)
 		if (!quiet) cat('Doing quartic kernel\n')
 #		library.dynam('splancs','krnqrt.o')
 		storage.mode(zgrid) <- "double"
-		klist <- .Fortran("krnqrt",
+		klist <- .Fortran(C_krnqrt,
 			pts[,1],
 			pts[,2],
 			as.integer(nptsk),

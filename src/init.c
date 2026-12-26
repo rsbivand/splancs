@@ -5,6 +5,7 @@
 
 /* .C calls */
 extern void ptinpoly1(void *, void *, void *, void *, void *, void *, void *, void *);
+/*extern void ptinpoly1(int *presult, double xpt, double ypt, double *xbuf, double *ybuf, int numpts);*/
 
 /* .Fortran calls */
 extern void F77_NAME(areapl)(void *, void *, void *, void *);
@@ -53,4 +54,5 @@ void R_init_splancs(DllInfo *dll)
 {
     R_registerRoutines(dll, CEntries, NULL, FortranEntries, NULL);
     R_useDynamicSymbols(dll, FALSE);
+    R_forceSymbols(dll, TRUE);
 }

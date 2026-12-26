@@ -8,7 +8,7 @@ C R port: copyright 1998-2000 by Roger S. Bivand
 
       dimension x(n),y(n),t(nsmse),g(1000),hd(1000),amse(nsmse)
       common /anu/ hcell,h(1000),aval(1000),ncell
-      pi=3.141592654
+      pi=3.141592654d0
 
       b=b2-b1
       a=a2-a1

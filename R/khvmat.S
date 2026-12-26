@@ -25,7 +25,7 @@ khvmat <- function(pts1,pts2,poly,s)
 	table <- matrix(0,ncol=ns,nrow=n)
         cmat <- matrix(0,ncol=ns,nrow=ns)
 
-slist <- .Fortran("khvmat",
+slist <- .Fortran(C_khvmat,
                 x,
                 y,
                 as.integer(n),

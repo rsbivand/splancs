@@ -30,7 +30,7 @@ stkhat <- function(pts, times, poly, tlimits, s, tm)
 	storage.mode(hs) <- "double"
 	storage.mode(ht) <- "double"
 	storage.mode(hst) <- "double"
-	ktlist <- .Fortran("stkhat",
+	ktlist <- .Fortran(C_stkhat,
 		x1,
 		y1,
 		t1,

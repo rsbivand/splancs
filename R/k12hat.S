@@ -25,7 +25,7 @@ k12hat <- function(pts1,pts2,poly, s)
 	h12 <- rep(0,times=ns)
 	h21 <- h12
 
-	klist <- .Fortran("k12hat",
+	klist <- .Fortran(C_k12hat,
 		ptsx1,
 		ptsy1,
 		as.integer(npt1),

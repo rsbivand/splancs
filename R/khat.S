@@ -32,7 +32,7 @@ khat <- function(pts, poly, s, newstyle=FALSE, checkpoly=TRUE)
         storage.mode(hkhat) <- "double"
         storage.mode(hkhats) <- "double"
 
-	klist <- .Fortran("trykh",
+	klist <- .Fortran(C_trykh,
 		ptsx,
 		ptsy,
 		as.integer(npt),

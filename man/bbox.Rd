@@ -4,6 +4,7 @@
 
 \name{bboxx}
 \alias{bboxx}
+\alias{bbox}
 \title{
 Generate a non-closed bounding polygon
 }
@@ -12,8 +13,10 @@ Generate a non-closed bounding polygon from the bounding box of an object
 }
 \usage{
 bboxx(obj)
+bbox(pts)
 }
 \arguments{
+\item{pts}{a points object}
 \item{obj}{
 A matrix with two rows and two columns reporting the bounding box of an object
 }}
@@ -26,7 +29,7 @@ The object used by \code{bboxx} may easily be created by using the \pkg{sp} \cod
 A points data set of four points giving the non-closed coordinates of the bounding box
 }
 \seealso{
-\code{\link{sbox}}, \code{\link[sp]{bbox}}
+\code{\link{sbox}}
 }
 
 \references{

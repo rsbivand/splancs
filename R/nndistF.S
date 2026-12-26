@@ -14,7 +14,7 @@ nndistF <- function(pts1,pts2)
 	dists <- rep(0,npts2)
         storage.mode(dists) <- "double"
 
-	nnlist <- .Fortran("nndisf", pts1[,1],
+	nnlist <- .Fortran(C_nndisf, pts1[,1],
 				 pts1[,2],
 	                         as.integer(npts1),
 	                         pts2[,1],

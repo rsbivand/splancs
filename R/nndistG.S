@@ -10,7 +10,7 @@ nndistG <- function(pts)
 	neighs <- rep(0,nptsg)
 	dists <- rep(0,nptsg)
         storage.mode(dists) <- "double"
-	nnlist <- .Fortran("nndisg", t(pts[,1:2]),
+	nnlist <- .Fortran(C_nndisg, t(pts[,1:2]),
 	                         as.integer(nptsg),
 	                         dists,
 				 as.integer(neighs),

@@ -15,7 +15,7 @@ n2dist <- function(pts1,pts2)
 	neighs <- rep(0,npts2)
         storage.mode(dists) <- "double"
 
-	nnlist <- .Fortran("n2dist", pts1[,1],
+	nnlist <- .Fortran(C_n2dist, pts1[,1],
 				 pts1[,2],
 	                         as.integer(npts1),
 	                         pts2[,1],

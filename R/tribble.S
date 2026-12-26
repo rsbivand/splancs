@@ -68,7 +68,7 @@ tribble <- function(ccflag,vars=NULL,alphas=NULL,betas=NULL,rho
 # initial steps - .5 for a,b,t, .1 for rho
 	if(is.null(steps))steps <- c(rep(0.5,length=ndvars*2+ncovars),.1)
 
-	l <- .Fortran('tribble',
+	l <- .Fortran(C_tribble,
 		as.integer(ccflag),
 		(allvars),
 		as.integer(npt),

@@ -22,7 +22,7 @@ mse2d <- function(pts,poly,nsmse,range)
         storage.mode(amse) <- "double"
         storage.mode(t) <- "double"
 	
-	mselist <- .Fortran("mse2d",
+	mselist <- .Fortran(C_mse2d,
 		ptsx,
 		ptsy,
 		as.integer(nptsm),

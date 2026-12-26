@@ -23,7 +23,7 @@ inout <- function (pts, poly, bound = NULL, quiet=TRUE)
 		   stop("bound must be NULL, TRUE, or FALSE")
 	   result <- integer(length=nptsi)
 	   bb <- as.vector(apply(sbox(as.points(xp, yp)), 2, range))
-	   za <- .C("ptinpoly1", as.integer(result), pts[, 1],
+	   za <- .C(C_ptinpoly1, as.integer(result), pts[, 1],
 		pts[, 2], xp, yp,
 		as.integer(np), as.double(bb), as.integer(nptsi),
 		PACKAGE="splancs")
@@ -41,7 +41,7 @@ inout <- function (pts, poly, bound = NULL, quiet=TRUE)
 	   else z[which(za[[1]] < 0)] <- TRUE
     } else {
 # ind converted to integer RSB 140930
-        piplist <- .Fortran("inpip", pts[, 1], pts[,2], 
+        piplist <- .Fortran(C_inpip, pts[, 1], pts[,2], 
             as.integer(nptsi), xp, yp, 
             as.integer(np), as.integer(ind),
 		PACKAGE="splancs")

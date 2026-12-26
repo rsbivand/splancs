@@ -14,7 +14,7 @@ areapl <- function(poly)
 	
 	answer <- 0
 
-	alist <- .Fortran(	"areapl",
+	alist <- .Fortran(C_areapl,
 			polyx,
 			polyy,
 			as.integer(np),

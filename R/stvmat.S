@@ -38,7 +38,7 @@ stvmat <- function(pts,times,poly,tlim,s,tm)
         long <- ns*nt
         cmat <- matrix(0,ncol=long,nrow=long)
 
-slist <- .Fortran("stsecal",
+slist <- .Fortran(C_stsecal,
                 x,
                 y,
                 as.integer(n),

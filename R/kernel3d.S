@@ -17,7 +17,7 @@ function(pts,times, xgr, ygr, zgr, hxy, hz)
         storage.mode(xgr) <- "double"
         storage.mode(ygr) <- "double"
         storage.mode(zgr) <- "double"
-	ans <- .Fortran("kern3d",
+	ans <- .Fortran(C_kern3d,
 		pts3[, 1],
 		pts3[, 2],
 		pts3[, 3],

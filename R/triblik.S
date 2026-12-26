@@ -47,7 +47,7 @@ triblik <- function(ccflag,vars=NULL,alphas=NULL,betas=NULL
 	
 	pars <- c(alphas,betas,thetas,rho)
 
-	l <- .Fortran('trblik',
+	l <- .Fortran(C_trblik,
 		as.integer(ccflag),
 		(allvars),
 		as.integer(npt),

@@ -13,7 +13,7 @@ c
 c    returns x and y vectors, and z giving smoothed values.
 
 c
-      parameter(pi=3.14159265358979323846264338)
+      parameter(pi=3.14159265358979323846264338d0)
       
       xw=a2-a1
       yw=b2-b1

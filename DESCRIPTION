@@ -1,6 +1,6 @@
 Package: splancs
-Version: 2.01-45
-Date: 2024-05-13
+Version: 2.01-46
+Date: 2026-12-26
 Title: Spatial and Space-Time Point Pattern Analysis
 Authors@R: c(
 	person("Roger", "Bivand", role = c("cre"), email = "Roger.Bivand@nhh.no"),
@@ -8,8 +8,8 @@ Authors@R: c(
 	person("Peter", "Diggle", role = "aut"),
 	person("Giovanni", "Petris", role = "ctb"),
 	person("Stephen", "Eglen", role = "ctb"))
-Depends: R (>= 2.10.0), sp (>= 0.9)
-Imports: stats, graphics, grDevices, methods
+Depends: R (>= 2.10.0)
+Imports: stats, graphics, grDevices
 Description: The Splancs package was written as an enhancement to S-Plus for display and analysis of spatial point pattern data; it has been ported to R and is in "maintenance mode". 
 License: GPL (>= 2)
 URL: https://www.maths.lancs.ac.uk/~rowlings/Splancs/, https://rsbivand.github.io/splancs/, https://github.com/rsbivand/splancs
