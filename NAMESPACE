@@ -5,20 +5,24 @@ useDynLib(splancs, .registration = TRUE, .fixes = "C_")
 # Export all names
 #exportPattern(".")
 #exportPattern("^[^\\.]")
-export(addpoints, areapl, as.points, bboxx, bbox, csr, delpoints, dsquare,
+export(addpoints, areapl, as.points, bboxx, csr, delpoints, dsquare,
   Fhat, Fzero, gen, getpoly, Ghat, gridpts, inout, inpip, is.points,
   k12hat, Kenv.csr, Kenv.label, Kenv.pcp, Kenv.tor1, Kenv.tor, kernel2d,
-  kernel3d, kernrat, kerview, khat, khvc, khvmat, mpoint, mse2d, n2dist,
-  nndistF, nndistG, npts, pcp, pcp.sim, pdense, pip, plt, pointmap, polymap,
-  ranpts, rLabel, rtor.shift, sbox, secal, Shift, splancs, spoints, stdiagn,
-  stkhat, stmctest, stsecal, stvmat, thin, tor.shift, tribble, triblik, zoom)
-export(print.khat, plot.khat)
+  spkernel2d,kernel3d, kernrat, kerview, khat, khvc, khvmat, mpoint, mse2d,
+  n2dist, nndistF, nndistG, npts, pcp, pcp.sim, pdense, pip, plt, pointmap,
+  polymap,ranpts, rLabel, rtor.shift, sbox, secal, Shift, splancs, spoints,
+  stdiagn, stkhat, stmctest, stsecal, stvmat, thin, tor.shift, tribble,
+  triblik, zoom)
 
 # Import all packages listed as Imports or Depends
+import(sp)
+importFrom(methods, slot)
 importFrom(stats, runif, quantile, optim, rpois, rnorm)
 importFrom(graphics, locator, identify, lines, par, hist, image, title, points, polygon, persp, abline, text)
 importFrom(grDevices, dev.cur, heat.colors, dev.off, dev.set, chull)
 
 S3method(print, ribfit)
+S3method(print, khat)
+S3method(plot, khat)
 S3method(print, khat)
 S3method(plot, khat)
