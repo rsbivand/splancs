@@ -3,13 +3,13 @@ C Peter Diggle (c) 1991-3; http://www.maths.lancs.ac.uk/~rowlings/Splancs/
 C R port: copyright 1998-2000 by Roger S. Bivand
 
       subroutine stsecal(x,y,n,xp,yp,np,s,ns,Smat,Svec,z,tlow,tupp
-     &     ,t,nt,Tmat,Tvec,long,Covmat)
+     &     ,t,nt,Tmat,Tvec,ilong,Covmat)
 
       implicit double precision (a-h,o-z)
 
       include 'bounds.h'
 
-      dimension x(n),y(n),s(ns),Covmat(long,long),xp(np+1),yp(np+1)
+      dimension x(n),y(n),s(ns),Covmat(ilong,ilong),xp(np+1),yp(np+1)
       dimension Smat(n,ns),Svec(ns),z(n),t(nt),Tmat(n,nt),Tvec(nt)
 c     
 c     The covariance matrix for the space time interaction
