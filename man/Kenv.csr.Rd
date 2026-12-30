@@ -54,7 +54,7 @@ lines(seq(2,30,2), sqrt(UL.khat$lower/pi)-seq(2,30,2), lty=2)
 Rowlingson, B. and Diggle, P. 1993 Splancs: spatial point pattern analysis
 code in S-Plus.  Computers and Geosciences, 19, 627-655;
 the original sources can be accessed at:
-\url{https://www.maths.lancs.ac.uk/~rowlings/Splancs/}. See also Bivand, R. and
+\url{https://web.archive.org/web/20251219071946/https://www.maths.lancs.ac.uk/~rowlings/Splancs/}. See also Bivand, R. and
 Gebhardt, A. 2000 Implementing functions for spatial statistical analysis
 using the R language. Journal of Geographical Systems, 2, 307-317.
 }

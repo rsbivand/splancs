@@ -81,7 +81,7 @@ Second-Order Intensity of Spatial Point Patterns.  \emph{J. R. Statist
 Soc} B51 81-92; Rowlingson, B. and Diggle, P. 1993 Splancs: spatial point
 pattern analysis code in S-Plus.  Computers and Geosciences, 19, 627-655,
 (Barry Rowlingson ); the original sources
-can be accessed at: \url{https://www.maths.lancs.ac.uk/~rowlings/Splancs/}. See
+can be accessed at: \url{https://web.archive.org/web/20251219071946/https://www.maths.lancs.ac.uk/~rowlings/Splancs/}. See
 also Bivand, R. and Gebhardt, A. 2000 Implementing functions for spatial
 statistical analysis using the R language. Journal of Geographical
 Systems, 2, 307-317.
