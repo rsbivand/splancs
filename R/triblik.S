@@ -56,8 +56,7 @@ triblik <- function(ccflag,vars=NULL,alphas=NULL,betas=NULL
 		as.integer(which),
 		as.integer(ndpars),
 		as.double(pars),
-		dlogl=as.double(1.00),
-		PACKAGE="splancs")
+		dlogl=as.double(1.00))
 	l$dlogl
 }
 	

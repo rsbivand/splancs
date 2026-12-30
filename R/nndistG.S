@@ -13,8 +13,7 @@ nndistG <- function(pts)
 	nnlist <- .Fortran(C_nndisg, t(pts[,1:2]),
 	                         as.integer(nptsg),
 	                         dists,
-				 as.integer(neighs),
-				PACKAGE="splancs")
+				 as.integer(neighs))
 	list(dists=nnlist[[3]],neighs=nnlist[[4]])
 }
 

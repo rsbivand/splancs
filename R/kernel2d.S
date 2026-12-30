@@ -56,8 +56,7 @@ kernel2d <- function(pts,poly,h0,nx=20,ny=20,kernel='quartic',quiet=FALSE)
 			as.integer(ny),
 			xgrid=xgrid,
 			ygrid=ygrid,
-			zgrid=zgrid,
-			PACKAGE="splancs")
+			zgrid=zgrid)
 		klist$zgrid[klist$zgrid<0] <- NA
 		res <- list(x=klist$xgrid,y=klist$ygrid,z=klist$zgrid,
 			 h0=h0,kernel=kernel)
@@ -99,7 +98,7 @@ spkernel2d <- function(pts, poly, h0, grd, kernel = "quartic") {
             2], as.integer(npoly), as.double(h0), as.double(a1), 
             as.double(a2), as.double(b1), as.double(b2), as.integer(nx), 
             as.integer(ny), xgrid = xgrid, ygrid = ygrid, 
-            zgrid = zgrid, PACKAGE = "splancs")
+            zgrid = zgrid)
         is.na(klist$zgrid) <- klist$zgrid < 0
         res <- c(klist$zgrid[,ncol(zgrid):1])
     }

@@ -33,8 +33,7 @@ mse2d <- function(pts,poly,nsmse,range)
 		as.integer(nsmse),
 		as.double(hsmse),
 		amse,
-		t,
-		PACKAGE="splancs")
+		t)
 		
 	list(mse=mselist[[10]],h=mselist[[11]])
 }

@@ -57,8 +57,7 @@ slist <- .Fortran(C_stsecal,
 		as.double(tmat),
 		as.double(tvec),
 		as.integer(long),
-		varmat=as.double(cmat),
-		PACKAGE="splancs")
+		varmat=as.double(cmat))
 
  ans <- matrix(slist$varmat,nrow=long,byrow=TRUE)
  ans <- array(ans,dim=c(nt,ns,nt,ns))

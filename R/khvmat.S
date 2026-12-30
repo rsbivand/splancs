@@ -38,8 +38,7 @@ slist <- .Fortran(C_khvmat,
                 as.integer(ns),
 		as.double(table),
 		as.double(bvec),
-		varmat=as.double(cmat),
-		PACKAGE="splancs")
+		varmat=as.double(cmat))
 
 ans <- matrix(slist$varmat,nrow=ns,byrow=TRUE)
 ans <- ans+t(ans)

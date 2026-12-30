@@ -20,8 +20,7 @@ nndistF <- function(pts1,pts2)
 	                         pts2[,1],
 	                         pts2[,2],
 	                         as.integer(npts2),
-	                         dists,
-				PACKAGE="splancs")
+	                         dists)
 	nnlist[[7]]
 }
 

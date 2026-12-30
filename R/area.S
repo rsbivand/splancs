@@ -18,8 +18,7 @@ areapl <- function(poly)
 			polyx,
 			polyy,
 			as.integer(np),
-			as.double(answer),
-			PACKAGE="splancs")
+			as.double(answer))
 	alist[[4]]	
 	
 }

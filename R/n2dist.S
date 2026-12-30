@@ -22,8 +22,7 @@ n2dist <- function(pts1,pts2)
 	                         pts2[,2],
 	                         as.integer(npts2),
 	                         dists,
-				as.integer(neighs),
-				PACKAGE="splancs")
+				as.integer(neighs))
 	list(dists=nnlist[[7]],neighs=nnlist[[8]])
 }
 

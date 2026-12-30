@@ -46,8 +46,7 @@ stkhat <- function(pts, times, poly, tlimits, s, tm)
 		as.double(thigh),
 		hs = hs,
 		ht = ht,
-		hst = hst,
-		PACKAGE="splancs")
+		hst = hst)
 
 	list(s=s,t=tm,ks = ktlist$hs, kt = ktlist$ht, kst = ktlist$hst)
 }
